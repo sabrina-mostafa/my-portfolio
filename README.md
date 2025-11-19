@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+
+# My Portfolio
+
+Welcome to my personal portfolio website, built with **Next.js 13** and modern web technologies. This project showcases my work, skills, and projects in an interactive and responsive web experience.
+
+🔗 **Live Demo:** [https://my-portfolio-eta-ebon-28.vercel.app/](https://my-portfolio-eta-ebon-28.vercel.app/)
+
+---
+
+## Features
+
+* **Modern Frontend:** Built with **Next.js 13**, React, and Tailwind CSS for responsive and fast UI.
+* **Optimized Fonts:** Utilizes `next/font` with the **Geist font** for clean and readable typography.
+* **Dark/Light Mode:** Includes a fully functional theme toggle for a better user experience.
+* **Responsive Design:** Fully responsive and mobile-friendly layout.
+* **Dynamic Sections:** Showcases **About, Skills, Projects, and Contact** sections.
+* **SEO Optimized:** Built with Next.js features for better SEO and performance.
+* **Easy Deployment:** Hosted on **Vercel** with automatic updates on push.
+
+---
+
+## Tech Stack
+
+* **Frontend:** Next.js 13, React, Tailwind CSS
+* **Fonts:** Geist via `next/font`
+* **Deployment:** Vercel
+* **Icons:** Lucide React
+
+---
 
 ## Getting Started
 
-First, run the development server:
+Clone the repository and run the development server:
 
 ```bash
+# Clone the repo
+git clone https://github.com/your-username/my-portfolio.git
+
+# Navigate to the project folder
+cd my-portfolio
+
+# Install dependencies
+npm install
+# or
+yarn install
+# or
+pnpm install
+
+# Run development server
 npm run dev
 # or
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view your portfolio locally.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deployment
+
+This project is deployed on **Vercel** for live access. You can deploy your own version by connecting the repository to Vercel.
+
+---
+
+## Sections in Portfolio
+
+* **Home:** Introduction and personal branding.
+* **About Me:** Personal background, skills, and experience.
+* **Skills:** A showcase of technical and soft skills.
+* **Projects:** Featured projects with links and descriptions.
+* **Contact:** Form or links to reach out.
+
+---
 
 ## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+* [Next.js Documentation](https://nextjs.org/docs) – Learn more about the framework.
+* [Tailwind CSS Documentation](https://tailwindcss.com/docs) – Utility-first CSS framework.
+* [Vercel Documentation](https://vercel.com/docs) – Deployment platform used for this portfolio.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Author
 
-## Deploy on Vercel
+**Sabrina Mostafa**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* Portfolio: [https://my-portfolio-eta-ebon-28.vercel.app/](https://my-portfolio-eta-ebon-28.vercel.app/)
+* GitHub: [https://github.com/sabrina-mostafa](https://github.com/sabrina-mostafa)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
