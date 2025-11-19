@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Sun, Moon, Github, Linkedin, Mail, Download } from 'lucide-react';
 
-const RESUME_FILE = '/mnt/data/Sabrina-Mostafa-Resume.pdf';
+const RESUME_FILE = 'https://drive.google.com/file/d/1yoBPvVLuKoUufUQGTMEQII2fHKsyWaOL/view?usp=sharing';
 
 const DATA = {
   name: 'Sabrina Mostafa',
